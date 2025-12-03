@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Назва Туристичного Сайту</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <a href="index.html">Логотип</a>
+        </div>
+        <nav class="menu">
+            <ul class="menu-links">
+                <li class="menu-item"><a href="index.html">Головна</a></li>
+                <li class="menu-item"><a href="tours.html">Тури</a></li>
+                <li class="menu-item"><a href="about.html">Про нас</a></li>
+                <li class="menu-item"><a href="contact.html">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="destination">
+            <h2 class="destination-title">Популярні туристичні напрямки</h2>
+            
+            <div class="destination-container">
+                <div class="card">
+                    <img src="images/destinations.jpg" alt="Ейфелева вежа" class="card-image">
+                    <h3 class="card-title">Париж, Франція</h3>
+                    <p class="card-text">
+                        Опис міста. Тут може бути текст про пам'ятки,
+                        що приваблюють туристів.
+                    </p>
+                    <a href="#" class="card-button">Дізнатись більше</a>
+                </div>
+                
+                <div class="card">
+                    </div>
+                
+                <div class="card">
+                    </div>
+                
+                <div style="clear: both;"></div> 
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <h2 class="contact-title">Контакти</h2>
+            <p class="intro-title">Заповніть форму для зворотного зв'язку</p>
+            
+            <form class="contact-form">
+                
+                <label for="name">Ваше ім'я:</label>
+                <textarea id="name" name="name" class="contact-textarea"></textarea>
+
+                <label for="email">Ваш Email:</label>
+                <textarea id="email" name="email" class="contact-textarea"></textarea>
+
+                <label for="message">Повідомлення:</label>
+                <textarea id="message" name="message" class="contact-textarea" rows="5"></textarea>
+                
+                <input type="submit" value="Надіслати">
+            </form>
+        </section>
+        
+    </main>
+
+    <footer class="footer">
+        <p>Copyright &copy; 2025 Назва Компанії. Всі права захищені.</p>
+    </footer>
+
+</body>
+</html>
